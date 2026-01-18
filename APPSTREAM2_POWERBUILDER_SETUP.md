@@ -13,6 +13,12 @@ organization's standards and the PowerBuilder license model you use.
 - Optional: Active Directory or SAML IdP for user access
 - Optional: S3 bucket for installers and user home folders
 
+## Terraform automation
+
+Terraform configuration is available in `terraform/` to provision the VPC,
+image builder, and AppStream stack. Review `terraform/README.md` for the apply
+sequence and set `appstream_image_name` after building the PowerBuilder image.
+
 ## 1. Plan networking and access
 
 1. Pick VPC subnets that can reach:
