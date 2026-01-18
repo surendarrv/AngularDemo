@@ -46,6 +46,12 @@ A comprehensive Angular application featuring an advanced data grid with multipl
 - Angular CLI
 - npm or yarn
 
+## AppStream 2.0 PowerBuilder setup
+
+Documentation for building an AppStream 2.0 image with PowerBuilder is available
+in `APPSTREAM2_POWERBUILDER_SETUP.md`.
+Terraform-based AWS setup is documented in `terraform/README.md`.
+
 ### Installation
 
 1. Clone the repository:

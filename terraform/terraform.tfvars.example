@@ -1,0 +1,7 @@
+aws_region            = "us-east-1"
+project_name          = "powerbuilder-appstream"
+base_image_name       = "AppStream-WinServer2019-01-12-2023"
+installers_bucket_name = "my-unique-appstream-installers"
+
+# Leave empty until you create the custom image with PowerBuilder.
+appstream_image_name = ""
